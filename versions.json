@@ -1,6 +1,15 @@
 {
     "versions": [
         {
+            "package_version": "0.2.3",
+            "download_url": "https://github.com/tyrope/BigWalkPoptracker/releases/download/v0.2.3/BigWalkPoptracker-v0.2.3.zip",
+            "sha256": "d5eb2b773d863117992647f14eaf4242d19ede245777ac4fc7f1fa3a0f824c97",
+            "changelog": [
+                "Replace placeholder green dome teleporter image with actual drawbridge teleporter image.",
+                "Fix the autoupdate whoopsie by actually increasing the version number in the manifest."
+            ]
+        },
+        {
             "package_version": "0.2.2",
             "download_url": "https://github.com/tyrope/BigWalkPoptracker/releases/download/v0.2.2/BigWalkPoptracker-v0.2.2.zip",
             "sha256": "5d0a4c3d69bf4af2e5853194e45383651e61c3b9911ecf718b7d45949d7f3f70",
