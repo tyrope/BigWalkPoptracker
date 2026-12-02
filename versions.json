@@ -3,9 +3,9 @@
         {
             "package_version": "0.2.4",
             "download_url": "https://github.com/tyrope/BigWalkPoptracker/releases/download/v0.2.4/BigWalkPoptracker-v0.2.4.zip",
-            "sha256": "d5eb2b773d863117992647f14eaf4242d19ede245777ac4fc7f1fa3a0f824c97",
+            "sha256": "a6188234d4592b10033be4d35dc99a3f7d4dc1e1ac8f953e876ffe2740e51443",
             "changelog": [
-                "Replace placeholder drawbridge door image with actual drawbridge door image."
+                "Replace placeholder drawbridge door image with actual drawbridge door image.",
                 "Panels not received are displayed as blank, so it's easier to see which panels you do not have."
             ]
         },
