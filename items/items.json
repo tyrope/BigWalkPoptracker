@@ -148,6 +148,7 @@
     {
         "name": "iconpanels",
         "type": "toggle",
+        "disabled_img": "images/items/blankpanel.png",
         "img": "images/items/iconpanels.png",
         "initial_active_state": false,
         "overlay_align": "right",
@@ -335,6 +336,7 @@
     {
         "name": "posepanels",
         "type": "toggle",
+        "disabled_img": "images/items/blankpanel.png",
         "img": "images/items/posepanels.png",
         "initial_active_state": false,
         "overlay_align": "right",
@@ -399,6 +401,7 @@
     {
         "name": "drawingpanels",
         "type": "toggle",
+        "disabled_img": "images/items/blankpanel.png",
         "img": "images/items/drawingpanels.png",
         "initial_active_state": false,
         "overlay_align": "right",
@@ -423,6 +426,7 @@
     {
         "name": "pointpanels",
         "type": "toggle",
+        "disabled_img": "images/items/blankpanel.png",
         "img": "images/items/pointpanels.png",
         "initial_active_state": false,
         "overlay_align": "right",
