@@ -1,6 +1,16 @@
 {
     "versions": [
         {
+            "package_version": "0.3.0-a1",
+            "download_url": "https://github.com/tyrope/BigWalkPoptracker/releases/download/v0.3.0-a1/BigWalkPoptracker-v0.3.0-a1.zip",
+            "sha256": "78ac70538f6472546b7079bfa6a6d30d91860f4d5520d1028bd1b89951e713ad",
+            "changelog": [
+                "ALPHA RELEASE: FOR TESTING ONLY. DO NOT USE IN REAL GAMES.",
+                "Renamed the lamps and light switches to be compatible with apworld 1.2.0",
+                "Needs testing: the X/Y locations of the newly renamed objects."
+            ]
+        },
+        {
             "package_version": "0.2.4",
             "download_url": "https://github.com/tyrope/BigWalkPoptracker/releases/download/v0.2.4/BigWalkPoptracker-v0.2.4.zip",
             "sha256": "a6188234d4592b10033be4d35dc99a3f7d4dc1e1ac8f953e876ffe2740e51443",
