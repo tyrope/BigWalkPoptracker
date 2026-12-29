@@ -58,12 +58,12 @@
                         "item_count": 1
                     },
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp 2 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Blue Castle Tower/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Blue Castle Tower/Pedestal Lamp 2 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Blue Castle Tower/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Blue Castle Tower/Pedestal Lamp 2 Held"
                         ],
                         "item_count": 1
                     },
@@ -164,12 +164,12 @@
                         "item_count": 1
                     },
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Green Cup Tower/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Green Cup Tower/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Green Cup Tower/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Green Cup Tower/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     },
@@ -228,36 +228,6 @@
                         ],
                         "visibility_rules": [
                             "^$ParseVisible|@Objectsanity/Peak/Radio"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 1 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Peak/Pedestal Lamp 1 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Peak/Pedestal Lamp 1 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 2 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Peak/Pedestal Lamp 2 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Peak/Pedestal Lamp 2 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 3 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Peak/Pedestal Lamp 3 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Peak/Pedestal Lamp 3 Held"
                         ],
                         "item_count": 1
                     }
@@ -320,6 +290,26 @@
                         "item_count": 1
                     },
                     {
+                        "name": "Pedestal Lamp (near walkie-talkie) Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Red Funnel Tower/Pedestal Lamp (near walkie-talkie) Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Red Funnel Tower/Pedestal Lamp (near walkie-talkie) Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp 3 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Red Funnel Tower/Pedestal Lamp 3 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Red Funnel Tower/Pedestal Lamp 3 Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
                         "name": "Pedestal Lamp 1 Held",
                         "access_rules": [
                             "^$ParseAccess|@Objectsanity/Red Funnel Tower/Pedestal Lamp 1 Held"
@@ -374,46 +364,6 @@
                         ],
                         "visibility_rules": [
                             "^$ParseVisible|@Objectsanity/South Peak/Scanner"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Lamp 1 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/South Peak/Lamp 1 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/South Peak/Lamp 1 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Lamp 2 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/South Peak/Lamp 2 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/South Peak/Lamp 2 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 1 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/South Peak/Pedestal Lamp 1 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/South Peak/Pedestal Lamp 1 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 2 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/South Peak/Pedestal Lamp 2 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/South Peak/Pedestal Lamp 2 Held"
                         ],
                         "item_count": 1
                     }
@@ -830,22 +780,22 @@
                         "item_count": 1
                     },
                     {
-                        "name": "Lamp 3 Held",
+                        "name": "Pedestal Lamp (Reunion) Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Tutorial/Lamp 3 Held"
+                            "^$ParseAccess|@Objectsanity/Tutorial/Pedestal Lamp (Reunion) Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Tutorial/Lamp 3 Held"
+                            "^$ParseVisible|@Objectsanity/Tutorial/Pedestal Lamp (Reunion) Held"
                         ],
                         "item_count": 1
                     },
                     {
-                        "name": "Lamp 4 Held",
+                        "name": "Pedestal Lamp (Hub) Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Tutorial/Lamp 4 Held"
+                            "^$ParseAccess|@Objectsanity/Tutorial/Pedestal Lamp (Hub) Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Tutorial/Lamp 4 Held"
+                            "^$ParseVisible|@Objectsanity/Tutorial/Pedestal Lamp (Hub) Held"
                         ],
                         "item_count": 1
                     },
@@ -1626,22 +1576,22 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Diffuser Peak/Lamp Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Diffuser Peak/Lamp Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
                         "name": "Pedestal Lamp Held",
                         "access_rules": [
                             "^$ParseAccess|@Objectsanity/Diffuser Peak/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
                             "^$ParseVisible|@Objectsanity/Diffuser Peak/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp 2 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Diffuser Peak/Pedestal Lamp 2 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Diffuser Peak/Pedestal Lamp 2 Held"
                         ],
                         "item_count": 1
                     }
@@ -1655,7 +1605,7 @@
                 ]
             },
             {
-                "name": "Cabin Fever Long",
+                "name": "Purple Tunnel Exit",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1664,22 +1614,22 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp 2 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Cabin Fever Long/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Purple Tunnel Exit/Pedestal Lamp 2 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Cabin Fever Long/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Purple Tunnel Exit/Pedestal Lamp 2 Held"
                         ],
                         "item_count": 1
                     },
                     {
                         "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Cabin Fever Long/Pedestal Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Purple Tunnel Exit/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Cabin Fever Long/Pedestal Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Purple Tunnel Exit/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -1693,7 +1643,7 @@
                 ]
             },
             {
-                "name": "Cannonball Commute",
+                "name": "Purple Peak Firework",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1702,12 +1652,22 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp 2 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Cannonball Commute/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Purple Peak Firework/Pedestal Lamp 2 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Cannonball Commute/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Purple Peak Firework/Pedestal Lamp 2 Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Purple Peak Firework/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Purple Peak Firework/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -1721,7 +1681,7 @@
                 ]
             },
             {
-                "name": "Cannonball",
+                "name": "Big Fiesta Beach",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1730,22 +1690,22 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp 1 Held",
+                        "name": "Pedestal Lamp 2 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Cannonball/Lamp 1 Held"
+                            "^$ParseAccess|@Objectsanity/Big Fiesta Beach/Pedestal Lamp 2 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Cannonball/Lamp 1 Held"
+                            "^$ParseVisible|@Objectsanity/Big Fiesta Beach/Pedestal Lamp 2 Held"
                         ],
                         "item_count": 1
                     },
                     {
-                        "name": "Lamp 2 Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Cannonball/Lamp 2 Held"
+                            "^$ParseAccess|@Objectsanity/Big Fiesta Beach/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Cannonball/Lamp 2 Held"
+                            "^$ParseVisible|@Objectsanity/Big Fiesta Beach/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -1759,7 +1719,7 @@
                 ]
             },
             {
-                "name": "Centurion Song",
+                "name": "Chairlift Purple Area",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1768,22 +1728,12 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Centurion Song/Lamp Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Centurion Song/Lamp Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
                         "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Centurion Song/Pedestal Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Chairlift Purple Area/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Centurion Song/Pedestal Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Chairlift Purple Area/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -1797,7 +1747,7 @@
                 ]
             },
             {
-                "name": "Coordinates",
+                "name": "Cannonball and Backpack",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1806,12 +1756,12 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Coordinates/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Cannonball and Backpack/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Coordinates/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Cannonball and Backpack/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -1825,7 +1775,7 @@
                 ]
             },
             {
-                "name": "Easy Simultaneous Press",
+                "name": "Big Wall",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1834,12 +1784,22 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp 2 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Easy Simultaneous Press/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Big Wall/Pedestal Lamp 2 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Easy Simultaneous Press/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Big Wall/Pedestal Lamp 2 Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Big Wall/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Big Wall/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -1853,7 +1813,7 @@
                 ]
             },
             {
-                "name": "Egg Hunt",
+                "name": "Coordinates",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1862,22 +1822,41 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Egg Hunt/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Coordinates/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Egg Hunt/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Coordinates/Pedestal Lamp Held"
                         ],
                         "item_count": 1
-                    },
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 1054,
+                        "y": 1605,
+                        "size": 6
+                    }
+                ]
+            },
+            {
+                "name": "Easy Simultaneous Press",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
                     {
                         "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Egg Hunt/Pedestal Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Easy Simultaneous Press/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Egg Hunt/Pedestal Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Easy Simultaneous Press/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -1891,7 +1870,7 @@
                 ]
             },
             {
-                "name": "High Button",
+                "name": "Egg Hunt",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1900,52 +1879,71 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp 1 Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/High Button/Lamp 1 Held"
+                            "^$ParseAccess|@Objectsanity/Egg Hunt/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/High Button/Lamp 1 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Lamp 2 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/High Button/Lamp 2 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/High Button/Lamp 2 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 1 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/High Button/Pedestal Lamp 1 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/High Button/Pedestal Lamp 1 Held"
+                            "^$ParseVisible|@Objectsanity/Egg Hunt/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     },
                     {
                         "name": "Pedestal Lamp 2 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/High Button/Pedestal Lamp 2 Held"
+                            "^$ParseAccess|@Objectsanity/Egg Hunt/Pedestal Lamp 2 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/High Button/Pedestal Lamp 2 Held"
+                            "^$ParseVisible|@Objectsanity/Egg Hunt/Pedestal Lamp 2 Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 432,
+                        "y": 399,
+                        "size": 6
+                    }
+                ]
+            },
+            {
+                "name": "Tutorial Area Firework",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp 3 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Tutorial Area Firework/Pedestal Lamp 3 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Tutorial Area Firework/Pedestal Lamp 3 Held"
                         ],
                         "item_count": 1
                     },
                     {
-                        "name": "Pedestal Lamp 3 Held",
+                        "name": "Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/High Button/Pedestal Lamp 3 Held"
+                            "^$ParseAccess|@Objectsanity/Tutorial Area Firework/Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/High Button/Pedestal Lamp 3 Held"
+                            "^$ParseVisible|@Objectsanity/Tutorial Area Firework/Lamp Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp 2 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Tutorial Area Firework/Pedestal Lamp 2 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Tutorial Area Firework/Pedestal Lamp 2 Held"
                         ],
                         "item_count": 1
                     }
@@ -1959,7 +1957,7 @@
                 ]
             },
             {
-                "name": "Invisible Ink",
+                "name": "Flare Run Answer",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1968,12 +1966,12 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Invisible Ink/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Flare Run Answer/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Invisible Ink/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Flare Run Answer/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -1987,7 +1985,7 @@
                 ]
             },
             {
-                "name": "Kick Up Pits",
+                "name": "Green Dome",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1996,12 +1994,22 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp 2 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Kick Up Pits/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Green Dome/Pedestal Lamp 2 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Kick Up Pits/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Green Dome/Pedestal Lamp 2 Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Green Dome/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Green Dome/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -2015,7 +2023,7 @@
                 ]
             },
             {
-                "name": "Memory Bombs",
+                "name": "Optical Telegraph Hint",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -2024,12 +2032,22 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Memory Bombs/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Optical Telegraph Hint/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Memory Bombs/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Optical Telegraph Hint/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp 2 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Optical Telegraph Hint/Pedestal Lamp 2 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Optical Telegraph Hint/Pedestal Lamp 2 Held"
                         ],
                         "item_count": 1
                     }
@@ -2052,26 +2070,6 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Musical Holiday/Lamp Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Musical Holiday/Lamp Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 1 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Musical Holiday/Pedestal Lamp 1 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Musical Holiday/Pedestal Lamp 1 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
                         "name": "Pedestal Lamp 2 Held",
                         "access_rules": [
                             "^$ParseAccess|@Objectsanity/Musical Holiday/Pedestal Lamp 2 Held"
@@ -2082,12 +2080,12 @@
                         "item_count": 1
                     },
                     {
-                        "name": "Pedestal Lamp 3 Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Musical Holiday/Pedestal Lamp 3 Held"
+                            "^$ParseAccess|@Objectsanity/Musical Holiday/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Musical Holiday/Pedestal Lamp 3 Held"
+                            "^$ParseVisible|@Objectsanity/Musical Holiday/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -2110,12 +2108,12 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Optical Telegraph/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Optical Telegraph/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Optical Telegraph/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Optical Telegraph/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -2123,13 +2121,14 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 428,
-                        "y": 574
+                        "x": 433,
+                        "y": 2369,
+                        "size": 6
                     }
                 ]
             },
             {
-                "name": "Poet and Pontiff",
+                "name": "Purple Area Megaphone",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -2138,12 +2137,12 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Poet and Pontiff/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Purple Area Megaphone/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Poet and Pontiff/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Purple Area Megaphone/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -2151,56 +2150,8 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 629,
-                        "y": 978
-                    }
-                ]
-            },
-            {
-                "name": "Pointers Paradise",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Lamp Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Pointers Paradise/Lamp Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Pointers Paradise/Lamp Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 1 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Pointers Paradise/Pedestal Lamp 1 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Pointers Paradise/Pedestal Lamp 1 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 2 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Pointers Paradise/Pedestal Lamp 2 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Pointers Paradise/Pedestal Lamp 2 Held"
-                        ],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "Objectsanity",
-                        "x": 310,
-                        "y": 471
+                        "x": 547,
+                        "y": 551
                     }
                 ]
             },
@@ -2214,12 +2165,12 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Scout Bombs/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Scout Bombs/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Scout Bombs/Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Scout Bombs/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -2227,13 +2178,13 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 580,
-                        "y": 107
+                        "x": 428,
+                        "y": 574
                     }
                 ]
             },
             {
-                "name": "Singer and Selector",
+                "name": "Yellow Tower Megaphone",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -2242,42 +2193,12 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Singer and Selector/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Yellow Tower Megaphone/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Singer and Selector/Lamp Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 1 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Singer and Selector/Pedestal Lamp 1 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Singer and Selector/Pedestal Lamp 1 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 2 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Singer and Selector/Pedestal Lamp 2 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Singer and Selector/Pedestal Lamp 2 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 3 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Singer and Selector/Pedestal Lamp 3 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Singer and Selector/Pedestal Lamp 3 Held"
+                            "^$ParseVisible|@Objectsanity/Yellow Tower Megaphone/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -2285,8 +2206,8 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 187,
-                        "y": 80
+                        "x": 629,
+                        "y": 978
                     }
                 ]
             },
@@ -2300,62 +2221,12 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Telescope to Box/Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Telescope to Box/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Telescope to Box/Lamp Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 1 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Telescope to Box/Pedestal Lamp 1 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Telescope to Box/Pedestal Lamp 1 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 2 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Telescope to Box/Pedestal Lamp 2 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Telescope to Box/Pedestal Lamp 2 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 3 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Telescope to Box/Pedestal Lamp 3 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Telescope to Box/Pedestal Lamp 3 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 4 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Telescope to Box/Pedestal Lamp 4 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Telescope to Box/Pedestal Lamp 4 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 5 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Telescope to Box/Pedestal Lamp 5 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Telescope to Box/Pedestal Lamp 5 Held"
+                            "^$ParseVisible|@Objectsanity/Telescope to Box/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -2363,8 +2234,9 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 241,
-                        "y": 352
+                        "x": 355,
+                        "y": 281,
+                        "size": 6
                     }
                 ]
             },
@@ -2378,22 +2250,22 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lamp 1 Held",
+                        "name": "Pedestal Lamp 5 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Teller Window/Lamp 1 Held"
+                            "^$ParseAccess|@Objectsanity/Teller Window/Pedestal Lamp 5 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Teller Window/Lamp 1 Held"
+                            "^$ParseVisible|@Objectsanity/Teller Window/Pedestal Lamp 5 Held"
                         ],
                         "item_count": 1
                     },
                     {
-                        "name": "Lamp 2 Held",
+                        "name": "Pedestal Lamp 6 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Teller Window/Lamp 2 Held"
+                            "^$ParseAccess|@Objectsanity/Teller Window/Pedestal Lamp 6 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Teller Window/Lamp 2 Held"
+                            "^$ParseVisible|@Objectsanity/Teller Window/Pedestal Lamp 6 Held"
                         ],
                         "item_count": 1
                     },
@@ -2441,8 +2313,8 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 213,
-                        "y": 397
+                        "x": 310,
+                        "y": 471
                     }
                 ]
             },
@@ -2455,16 +2327,6 @@
                     " "
                 ],
                 "sections": [
-                    {
-                        "name": "Lamp Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Trap Room/Lamp Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Trap Room/Lamp Held"
-                        ],
-                        "item_count": 1
-                    },
                     {
                         "name": "Pedestal Lamp Held",
                         "access_rules": [
@@ -2479,8 +2341,56 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 544,
-                        "y": 724
+                        "x": 580,
+                        "y": 107
+                    }
+                ]
+            },
+            {
+                "name": "Mountain Top",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Mountain Top/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Mountain Top/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp (Entrance) Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Mountain Top/Pedestal Lamp (Entrance) Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Mountain Top/Pedestal Lamp (Entrance) Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp (Plateau) Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Mountain Top/Pedestal Lamp (Plateau) Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Mountain Top/Pedestal Lamp (Plateau) Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 187,
+                        "y": 80
                     }
                 ]
             },
@@ -2507,13 +2417,14 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 395,
-                        "y": 515
+                        "x": 218,
+                        "y": 2047,
+                        "size": 6
                     }
                 ]
             },
             {
-                "name": "Breadcrumb Loop",
+                "name": "Yellow Flare",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -2524,20 +2435,30 @@
                     {
                         "name": "Pedestal Lamp 1 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Breadcrumb Loop/Pedestal Lamp 1 Held"
+                            "^$ParseAccess|@Objectsanity/Yellow Flare/Pedestal Lamp 1 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Breadcrumb Loop/Pedestal Lamp 1 Held"
+                            "^$ParseVisible|@Objectsanity/Yellow Flare/Pedestal Lamp 1 Held"
                         ],
                         "item_count": 1
                     },
                     {
                         "name": "Pedestal Lamp 2 Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Breadcrumb Loop/Pedestal Lamp 2 Held"
+                            "^$ParseAccess|@Objectsanity/Yellow Flare/Pedestal Lamp 2 Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Breadcrumb Loop/Pedestal Lamp 2 Held"
+                            "^$ParseVisible|@Objectsanity/Yellow Flare/Pedestal Lamp 2 Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp 3 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Yellow Flare/Pedestal Lamp 3 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Yellow Flare/Pedestal Lamp 3 Held"
                         ],
                         "item_count": 1
                     }
@@ -2545,8 +2466,37 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 495,
-                        "y": 403
+                        "x": 18,
+                        "y": 1311,
+                        "size": 6
+                    }
+                ]
+            },
+            {
+                "name": "Cabin Fever Long",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Cabin Fever Long/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Cabin Fever Long/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 241,
+                        "y": 352
                     }
                 ]
             },
@@ -2573,13 +2523,14 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 371,
-                        "y": 547
+                        "x": 89,
+                        "y": 2425,
+                        "size": 6
                     }
                 ]
             },
             {
-                "name": "Observation Room",
+                "name": "Tutorial Exit",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -2588,32 +2539,12 @@
                 ],
                 "sections": [
                     {
-                        "name": "Pedestal Lamp 1 Held",
+                        "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Observation Room/Pedestal Lamp 1 Held"
+                            "^$ParseAccess|@Objectsanity/Tutorial Exit/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Observation Room/Pedestal Lamp 1 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 2 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Observation Room/Pedestal Lamp 2 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Observation Room/Pedestal Lamp 2 Held"
-                        ],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Pedestal Lamp 3 Held",
-                        "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Observation Room/Pedestal Lamp 3 Held"
-                        ],
-                        "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Observation Room/Pedestal Lamp 3 Held"
+                            "^$ParseVisible|@Objectsanity/Tutorial Exit/Pedestal Lamp Held"
                         ],
                         "item_count": 1
                     }
@@ -2621,8 +2552,134 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 488,
-                        "y": 274
+                        "x": 1983,
+                        "y": 1814,
+                        "size": 6
+                    }
+                ]
+            },
+            {
+                "name": "Hub Firework",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Hub Firework/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Hub Firework/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp 2 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Hub Firework/Pedestal Lamp 2 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Hub Firework/Pedestal Lamp 2 Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 143,
+                        "y": 1545,
+                        "size": 6
+                    }
+                ]
+            },
+            {
+                "name": "Green Flare",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Green Flare/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Green Flare/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 1911,
+                        "y": 1294,
+                        "size": 6
+                    }
+                ]
+            },
+            {
+                "name": "Black Monolith Tower",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Black Monolith Tower/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Black Monolith Tower/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 213,
+                        "y": 397
+                    }
+                ]
+            },
+            {
+                "name": "Blue Tunnel Entrance",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Blue Tunnel Entrance/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Blue Tunnel Entrance/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 925,
+                        "y": 83,
+                        "size": 6
                     }
                 ]
             },
@@ -2649,8 +2706,8 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 605,
-                        "y": 696
+                        "x": 544,
+                        "y": 724
                     }
                 ]
             },
@@ -2677,13 +2734,51 @@
                 "map_locations": [
                     {
                         "map": "Objectsanity",
-                        "x": 666,
-                        "y": 294
+                        "x": 395,
+                        "y": 515
                     }
                 ]
             },
             {
-                "name": "Ring Room",
+                "name": "Pointers Paradise",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp 3 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Pointers Paradise/Pedestal Lamp 3 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Pointers Paradise/Pedestal Lamp 3 Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp 2 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Pointers Paradise/Pedestal Lamp 2 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Pointers Paradise/Pedestal Lamp 2 Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 495,
+                        "y": 403
+                    }
+                ]
+            },
+            {
+                "name": "Green Tower Megaphone",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -2694,10 +2789,142 @@
                     {
                         "name": "Pedestal Lamp Held",
                         "access_rules": [
-                            "^$ParseAccess|@Objectsanity/Ring Room/Pedestal Lamp Held"
+                            "^$ParseAccess|@Objectsanity/Green Tower Megaphone/Pedestal Lamp Held"
                         ],
                         "visibility_rules": [
-                            "^$ParseVisible|@Objectsanity/Ring Room/Pedestal Lamp Held"
+                            "^$ParseVisible|@Objectsanity/Green Tower Megaphone/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 371,
+                        "y": 547
+                    }
+                ]
+            },
+            {
+                "name": "Chairlift Yellow Tower Stop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Chairlift Yellow Tower Stop/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Chairlift Yellow Tower Stop/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp 2 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Chairlift Yellow Tower Stop/Pedestal Lamp 2 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Chairlift Yellow Tower Stop/Pedestal Lamp 2 Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 488,
+                        "y": 274
+                    }
+                ]
+            },
+            {
+                "name": "Chairlift Yellow Tower Beach",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Chairlift Yellow Tower Beach/Pedestal Lamp Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Chairlift Yellow Tower Beach/Pedestal Lamp Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 605,
+                        "y": 696
+                    }
+                ]
+            },
+            {
+                "name": "Left Arch Door",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp (Past) Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Left Arch Door/Pedestal Lamp (Past) Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Left Arch Door/Pedestal Lamp (Past) Held"
+                        ],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Pedestal Lamp (Hub) Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Left Arch Door/Pedestal Lamp (Hub) Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Left Arch Door/Pedestal Lamp (Hub) Held"
+                        ],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Objectsanity",
+                        "x": 666,
+                        "y": 294
+                    }
+                ]
+            },
+            {
+                "name": "Hub",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pedestal Lamp 4 Held",
+                        "access_rules": [
+                            "^$ParseAccess|@Objectsanity/Hub/Pedestal Lamp 4 Held"
+                        ],
+                        "visibility_rules": [
+                            "^$ParseVisible|@Objectsanity/Hub/Pedestal Lamp 4 Held"
                         ],
                         "item_count": 1
                     }
@@ -2713,3 +2940,4 @@
         ]
     }
 ]
+
